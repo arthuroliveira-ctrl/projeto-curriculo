@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gerador de Currículo & LinkedIn</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-content">
+      <span class="badge">✦ Grátis & Rápido</span>
+      <h1>Crie seu Currículo<br/>& Perfil LinkedIn</h1>
+      <p>Preencha o formulário e receba um currículo profissional e um perfil LinkedIn otimizado em segundos.</p>
+      <a href="#formulario" class="btn-primary">Começar agora →</a>
+    </div>
+  </header>
+
+  <section id="formulario" class="form-section">
+    <div class="container">
+      <h2>Seus Dados</h2>
+      <p class="subtitle">Preencha com atenção — quanto mais detalhes, melhor o resultado.</p>
+
+      <form id="curriculoForm">
+        <div class="form-grid">
+          <div class="field">
+            <label for="nome">Nome completo *</label>
+            <input type="text" id="nome" placeholder="Ex: João Silva" required />
+          </div>
+          <div class="field">
+            <label for="area">Área de atuação *</label>
+            <input type="text" id="area" placeholder="Ex: Desenvolvimento de Software" required />
+          </div>
+          <div class="field">
+            <label for="cargo">Cargo desejado *</label>
+            <input type="text" id="cargo" placeholder="Ex: Tech Lead, Analista de Marketing..." required />
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" placeholder="seuemail@exemplo.com" />
+          </div>
+          <div class="field">
+            <label for="telefone">Telefone</label>
+            <input type="text" id="telefone" placeholder="(11) 99999-9999" />
+          </div>
+          <div class="field">
+            <label for="cidade">Cidade / Estado</label>
+            <input type="text" id="cidade" placeholder="Ex: São Paulo, SP" />
+          </div>
+        </div>
+
+        <div class="field full">
+          <label for="objetivo">Objetivo profissional *</label>
+          <textarea id="objetivo" rows="3" placeholder="Ex: Atuar como Tech Lead em empresas de tecnologia focadas em inovação..." required></textarea>
+        </div>
+
+        <div class="field full">
+          <label for="experiencias">Experiências profissionais *</label>
+          <textarea id="experiencias" rows="5" placeholder="Ex:&#10;- Desenvolvedor Backend | Empresa X | 2021–2024&#10;  Desenvolvimento de APIs REST em Python, redução de 30% no tempo de resposta." required></textarea>
+        </div>
+
+        <div class="field full">
+          <label for="formacao">Formação acadêmica *</label>
+          <textarea id="formacao" rows="3" placeholder="Ex:&#10;- Bacharelado em Ciência da Computação | USP | 2019" required></textarea>
+        </div>
+
+        <div class="field full">
+          <label for="habilidades">Habilidades *</label>
+          <textarea id="habilidades" rows="3" placeholder="Ex: Python, AWS, Docker, SQL, Liderança, Comunicação, Scrum..." required></textarea>
+        </div>
+
+        <div class="field full">
+          <label for="idiomas">Idiomas</label>
+          <input type="text" id="idiomas" placeholder="Ex: Português (nativo), Inglês (avançado)" />
+        </div>
+
+        <div class="field full">
+          <label for="certificados">Certificações / Cursos</label>
+          <textarea id="certificados" rows="3" placeholder="Ex:&#10;- AWS Certified Solutions Architect | 2023"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary btn-full">✦ Gerar Currículo & LinkedIn</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="resultado" class="result-section hidden">
+    <div class="container">
+      <div class="result-header">
+        <h2>✦ Seu Resultado</h2>
+        <button id="btnImprimir" class="btn-outline">🖨 Imprimir / Salvar PDF</button>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-tab="curriculo">📄 Currículo</button>
+        <button class="tab" data-tab="linkedin">💼 LinkedIn</button>
+        <button class="tab" data-tab="dicas">💡 Dicas de Melhoria</button>
+      </div>
+
+      <div id="tab-curriculo" class="tab-content active">
+        <div class="card" id="curriculo-output"></div>
+      </div>
+
+      <div id="tab-linkedin" class="tab-content">
+        <div class="card" id="linkedin-output"></div>
+      </div>
+
+      <div id="tab-dicas" class="tab-content">
+        <div class="card" id="dicas-output"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Gerador de Currículo & LinkedIn — Feito com ✦ para impulsionar sua carreira</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
